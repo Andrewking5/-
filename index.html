@@ -1,0 +1,582 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>台北寶萊納啤酒餐廳 | Taipei Paulaner Beer Restaurant</title>
+  <meta name="description" content="台北寶萊納啤酒餐廳 - 源自1634年慕尼黑的正宗德式啤酒餐廳，新鮮現釀德國啤酒搭配精緻德式料理。">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Noto+Sans+TC:wght@300;400;500;700&family=Lora:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Navigation -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="nav-logo">
+        <img src="https://www.paulaner.com/assets/images/header/logo_180px.png" alt="Paulaner Logo" class="logo-img">
+        <span class="logo-text">PAULANER TAIPEI</span>
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="#about" data-i18n="nav_about">關於我們</a></li>
+        <li><a href="#features" data-i18n="nav_features">餐廳特色</a></li>
+        <li><a href="#menu" data-i18n="nav_menu">精選菜單</a></li>
+        <li><a href="#gallery" data-i18n="nav_gallery">餐廳環境</a></li>
+        <li><a href="#contact" data-i18n="nav_contact">聯絡我們</a></li>
+        <li><a href="tel:02-2891-7677" class="nav-cta" data-i18n="nav_reserve">立即訂位</a></li>
+        <li class="lang-switcher">
+          <button class="lang-btn active" data-lang="zh-TW" title="繁體中文">繁</button>
+          <button class="lang-btn" data-lang="zh-CN" title="简体中文">简</button>
+          <button class="lang-btn" data-lang="en" title="English">EN</button>
+          <button class="lang-btn" data-lang="de" title="Deutsch">DE</button>
+        </li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero" id="hero">
+    <div class="hero-overlay"></div>
+    <div class="hero-particles" id="particles"></div>
+    <div class="hero-content">
+      <img src="https://www.paulaner.com/assets/images/header/logo_180px.png" alt="Paulaner Logo" class="hero-logo" data-aos="fade-down">
+      <div class="hero-badge" data-aos="fade-down">SEIT 1634 &bull; MUNCHEN</div>
+      <h1 data-aos="fade-up">
+        <span class="hero-title-zh">台北寶萊納</span>
+        <span class="hero-title-sub">啤酒餐廳</span>
+      </h1>
+      <p class="hero-desc" data-aos="fade-up" data-aos-delay="200" data-i18n="hero_desc">
+        源自慕尼黑的百年釀酒工藝，在台北品味最正宗的德式啤酒與美食
+      </p>
+      <div class="hero-actions" data-aos="fade-up" data-aos-delay="400">
+        <a href="#menu" class="btn btn-primary" data-i18n="hero_btn_menu">探索菜單</a>
+        <a href="tel:02-2891-7677" class="btn btn-outline" data-i18n="hero_btn_reserve">預約訂位</a>
+      </div>
+      <div class="hero-scroll">
+        <a href="#about"><i class="fas fa-chevron-down"></i></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="about section" id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-image" data-aos="fade-right">
+          <div class="about-img-wrapper">
+            <img src="https://pimg.1px.tw/kateblythe/1636139636-2884411045-g.jpg" alt="台北寶萊納啤酒餐廳內部" class="about-img">
+          </div>
+          <div class="about-badge">
+            <span class="badge-number">392</span>
+            <span class="badge-text" data-i18n="about_badge">年釀酒傳承</span>
+          </div>
+        </div>
+        <div class="about-content" data-aos="fade-left">
+          <div class="section-label" data-i18n="about_label">OUR STORY</div>
+          <h2 class="section-title" data-i18n="about_title">百年德國釀酒工藝<br>在台北的傳承</h2>
+          <p class="about-text" data-i18n="about_text1">
+            寶萊納（Paulaner）創立於1634年的德國慕尼黑，是德國六大啤酒廠之一。我們嚴格遵循巴伐利亞純淨法（Reinheitsgebot），僅使用啤酒花、麥芽、水和酵母四種原料釀造，每一口都是對傳統的致敬。
+          </p>
+          <p class="about-text" data-i18n="about_text2">
+            台北寶萊納啤酒餐廳由南僑集團引進台灣，坐落於北投關渡，緊鄰捷運關渡站。我們的啤酒由德國釀酒師全程監製，搭配融合德式與在地食材的精緻料理，為您帶來最道地的慕尼黑啤酒餐廳體驗。
+          </p>
+          <div class="about-stats">
+            <div class="stat">
+              <span class="stat-number" data-count="392">0</span>
+              <span class="stat-label" data-i18n="stat_years">年歷史</span>
+            </div>
+            <div class="stat">
+              <span class="stat-number" data-count="310">0</span>
+              <span class="stat-label" data-i18n="stat_seats">個座位</span>
+            </div>
+            <div class="stat">
+              <span class="stat-number" data-count="4">0</span>
+              <span class="stat-label" data-i18n="stat_ingredients">種純淨原料</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features Section -->
+  <section class="features section" id="features">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <div class="section-label" data-i18n="features_label">WHY CHOOSE US</div>
+        <h2 class="section-title" data-i18n="features_title">餐廳特色</h2>
+        <p class="section-desc" data-i18n="features_desc">結合德國百年釀酒傳統與台灣在地食材，打造獨一無二的用餐體驗</p>
+      </div>
+      <div class="features-grid">
+        <div class="feature-card" data-aos="fade-up" data-aos-delay="0">
+          <div class="feature-icon"><i class="fas fa-beer-mug-empty"></i></div>
+          <h3 data-i18n="feature1_title">現釀德國啤酒</h3>
+          <p data-i18n="feature1_desc">遵循1516年巴伐利亞純淨法，德國釀酒師全程監製，新鮮現釀的Paulaner啤酒，口感純正醇厚。</p>
+        </div>
+        <div class="feature-card" data-aos="fade-up" data-aos-delay="100">
+          <div class="feature-icon"><i class="fas fa-utensils"></i></div>
+          <h3 data-i18n="feature2_title">德式經典料理</h3>
+          <p data-i18n="feature2_desc">德國豬腳、巴伐利亞香腸拼盤、蝴蝶餅等經典德式料理，搭配啤酒的完美組合。</p>
+        </div>
+        <div class="feature-card" data-aos="fade-up" data-aos-delay="200">
+          <div class="feature-icon"><i class="fas fa-leaf"></i></div>
+          <h3 data-i18n="feature3_title">在地食材融合</h3>
+          <p data-i18n="feature3_desc">選用關渡鴨蛋、台梗九號米、紅藜等台灣優質食材，創造德式與在地的美味碰撞。</p>
+        </div>
+        <div class="feature-card" data-aos="fade-up" data-aos-delay="300">
+          <div class="feature-icon"><i class="fas fa-cloud-sun"></i></div>
+          <h3 data-i18n="feature4_title">戶外啤酒花園</h3>
+          <p data-i18n="feature4_desc">室內220席、戶外90席及30人包廂，在綠意盎然的關渡享受悠閒的啤酒花園時光。</p>
+        </div>
+        <div class="feature-card" data-aos="fade-up" data-aos-delay="400">
+          <div class="feature-icon"><i class="fas fa-bread-slice"></i></div>
+          <h3 data-i18n="feature5_title">手工烘焙坊</h3>
+          <p data-i18n="feature5_desc">附設手工烘焙坊，每日新鮮出爐的歐式麵包與精緻糕點，為您的用餐增添幸福滋味。</p>
+        </div>
+        <div class="feature-card" data-aos="fade-up" data-aos-delay="500">
+          <div class="feature-icon"><i class="fas fa-train-subway"></i></div>
+          <h3 data-i18n="feature6_title">交通便利</h3>
+          <p data-i18n="feature6_desc">鄰近捷運關渡站1號出口，步行約8分鐘即達，讓您輕鬆前來享受美食佳釀。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Menu Section -->
+  <section class="menu section" id="menu">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <div class="section-label" data-i18n="menu_label">OUR MENU</div>
+        <h2 class="section-title" data-i18n="menu_title">精選菜單</h2>
+        <p class="section-desc" data-i18n="menu_desc">從經典德式佳餚到創意在地融合，每道菜都是精心傑作</p>
+      </div>
+
+      <!-- Menu Filter -->
+      <div class="menu-filter" data-aos="fade-up">
+        <button class="filter-btn active" data-filter="all" data-i18n="filter_all">全部</button>
+        <button class="filter-btn" data-filter="signature" data-i18n="filter_signature">招牌推薦</button>
+        <button class="filter-btn" data-filter="german" data-i18n="filter_german">德式經典</button>
+        <button class="filter-btn" data-filter="local" data-i18n="filter_local">在地特色</button>
+        <button class="filter-btn" data-filter="beer" data-i18n="filter_beer">啤酒</button>
+      </div>
+
+      <div class="menu-grid">
+        <div class="menu-card" data-category="signature" data-aos="fade-up">
+          <div class="menu-card-img">
+            <img src="images/menu/fried-chicken.jpg" alt="寶萊納啤酒轟炸雞" class="menu-img" loading="lazy">
+            <span class="menu-tag" data-i18n="tag_signature">招牌</span>
+          </div>
+          <div class="menu-card-content">
+            <div class="menu-card-header">
+              <h3 data-i18n="menu_item1_name">寶萊納啤酒轟炸雞</h3>
+              <span class="menu-price">NT$290</span>
+            </div>
+            <p data-i18n="menu_item1_desc">以Paulaner啤酒調製麵衣，金黃酥脆的外皮包裹多汁雞肉，啤酒香氣四溢。</p>
+          </div>
+        </div>
+
+        <div class="menu-card" data-category="local" data-aos="fade-up" data-aos-delay="100">
+          <div class="menu-card-img">
+            <img src="images/menu/dual-rice.jpg" alt="關渡雙色炒飯" class="menu-img" loading="lazy">
+            <span class="menu-tag tag-local" data-i18n="tag_local">在地</span>
+          </div>
+          <div class="menu-card-content">
+            <div class="menu-card-header">
+              <h3 data-i18n="menu_item2_name">關渡雙色炒飯</h3>
+              <span class="menu-price">NT$300</span>
+            </div>
+            <p data-i18n="menu_item2_desc">選用關渡在地鴨蛋與紅藜，雙色交織的視覺饗宴，口感層次豐富。</p>
+          </div>
+        </div>
+
+        <div class="menu-card" data-category="german" data-aos="fade-up" data-aos-delay="200">
+          <div class="menu-card-img">
+            <img src="images/menu/pork-knuckle.jpg" alt="德式水煮豬腳" class="menu-img" loading="lazy">
+            <span class="menu-tag tag-classic" data-i18n="tag_classic">經典</span>
+          </div>
+          <div class="menu-card-content">
+            <div class="menu-card-header">
+              <h3 data-i18n="menu_item3_name">德式水煮豬腳</h3>
+              <span class="menu-price">NT$580</span>
+            </div>
+            <p data-i18n="menu_item3_desc">傳統巴伐利亞風味，豬腳外皮金黃酥脆、內裡軟嫩多汁，搭配酸菜更對味。</p>
+          </div>
+        </div>
+
+        <div class="menu-card" data-category="german" data-aos="fade-up" data-aos-delay="300">
+          <div class="menu-card-img">
+            <img src="images/menu/sausage-platter.jpg" alt="巴伐利亞香腸拼盤" class="menu-img" loading="lazy">
+          </div>
+          <div class="menu-card-content">
+            <div class="menu-card-header">
+              <h3 data-i18n="menu_item4_name">巴伐利亞香腸拼盤</h3>
+              <span class="menu-price">NT$480</span>
+            </div>
+            <p data-i18n="menu_item4_desc">精選多款德式香腸，搭配酸菜與薯泥，佐以芥末醬，經典德國風味。</p>
+          </div>
+        </div>
+
+        <div class="menu-card" data-category="signature" data-aos="fade-up" data-aos-delay="400">
+          <div class="menu-card-img">
+            <img src="images/menu/sausage-pizza.jpg" alt="德式綜合肉腸起司披薩" class="menu-img" loading="lazy">
+            <span class="menu-tag" data-i18n="tag_popular">人氣</span>
+          </div>
+          <div class="menu-card-content">
+            <div class="menu-card-header">
+              <h3 data-i18n="menu_item5_name">德式綜合肉腸起司披薩</h3>
+              <span class="menu-price">NT$380</span>
+            </div>
+            <p data-i18n="menu_item5_desc">鋪滿德式肉腸與濃郁起司的手工披薩，烤至金黃的邊緣散發誘人香氣。</p>
+          </div>
+        </div>
+
+        <div class="menu-card" data-category="local" data-aos="fade-up" data-aos-delay="500">
+          <div class="menu-card-img">
+            <img src="images/menu/udon-noodle.jpg" alt="紅藜鴨蛋烏龍麵" class="menu-img" loading="lazy">
+            <span class="menu-tag tag-local" data-i18n="tag_new">新品</span>
+          </div>
+          <div class="menu-card-content">
+            <div class="menu-card-header">
+              <h3 data-i18n="menu_item6_name">紅藜鴨蛋烏龍麵</h3>
+              <span class="menu-price">NT$220</span>
+            </div>
+            <p data-i18n="menu_item6_desc">結合台灣紅藜與關渡鴨蛋，Q彈烏龍麵條吸附鮮美湯汁，營養滿分。</p>
+          </div>
+        </div>
+
+        <div class="menu-card" data-category="beer" data-aos="fade-up" data-aos-delay="600">
+          <div class="menu-card-img">
+            <img src="images/menu/draft-beer.jpg" alt="Paulaner 現釀生啤" class="menu-img" loading="lazy">
+            <span class="menu-tag tag-beer" data-i18n="tag_fresh">現釀</span>
+          </div>
+          <div class="menu-card-content">
+            <div class="menu-card-header">
+              <h3 data-i18n="menu_item7_name">Paulaner 現釀生啤</h3>
+              <span class="menu-price">NT$200起</span>
+            </div>
+            <p data-i18n="menu_item7_desc">遵循巴伐利亞純淨法現場釀造，提供小杯選項，多款風味任您品嚐。</p>
+          </div>
+        </div>
+
+        <div class="menu-card" data-category="signature" data-aos="fade-up" data-aos-delay="700">
+          <div class="menu-card-img">
+            <div class="menu-placeholder xlb"><i class="fas fa-circle-dot"></i></div>
+            <span class="menu-tag" data-i18n="tag_tuesday">週二限定</span>
+          </div>
+          <div class="menu-card-content">
+            <div class="menu-card-header">
+              <h3 data-i18n="menu_item8_name">小籠包配啤酒</h3>
+              <span class="menu-price" data-i18n="menu_item8_price">週二晚間吃到飽</span>
+            </div>
+            <p data-i18n="menu_item8_desc">每週二晚間限定！南僑集團旗下點水樓經典小籠包搭配新鮮啤酒，中西合璧的極致享受。</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="menu-note" data-aos="fade-up">
+        <p data-i18n="menu_note">* 以上價格需另加10%服務費 | 實際菜單與價格以現場為準</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery / Atmosphere Section -->
+  <section class="gallery section" id="gallery">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <div class="section-label" data-i18n="gallery_label">ATMOSPHERE</div>
+        <h2 class="section-title" data-i18n="gallery_title">餐廳環境</h2>
+        <p class="section-desc" data-i18n="gallery_desc">從熱鬧的啤酒大廳到悠閒的戶外花園，找到屬於您的完美角落</p>
+      </div>
+      <div class="gallery-grid">
+        <div class="gallery-item gallery-large" data-aos="fade-up">
+          <img src="https://pimg.1px.tw/jarvi2s/1580695746-621700328.jpg" alt="德式啤酒大廳" class="gallery-img">
+          <div class="gallery-overlay">
+            <span data-i18n="gallery_1">德式啤酒大廳</span>
+            <small data-i18n="gallery_1_sub">室內220席座位</small>
+          </div>
+        </div>
+        <div class="gallery-item" data-aos="fade-up" data-aos-delay="100">
+          <img src="https://pimg.1px.tw/jarvi2s/1580695808-2645080350.jpg" alt="戶外啤酒花園" class="gallery-img">
+          <div class="gallery-overlay">
+            <span data-i18n="gallery_2">戶外啤酒花園</span>
+            <small data-i18n="gallery_2_sub">90席露天座位</small>
+          </div>
+        </div>
+        <div class="gallery-item" data-aos="fade-up" data-aos-delay="200">
+          <img src="https://pimg.1px.tw/jeff6514/1512829446-2753862434.jpg" alt="VIP包廂" class="gallery-img">
+          <div class="gallery-overlay">
+            <span data-i18n="gallery_3">VIP包廂</span>
+            <small data-i18n="gallery_3_sub">可容納30人</small>
+          </div>
+        </div>
+        <div class="gallery-item" data-aos="fade-up" data-aos-delay="300">
+          <img src="https://pimg.1px.tw/jarvi2s/1580695749-1224788290.jpg" alt="吧台與啤酒設備" class="gallery-img">
+          <div class="gallery-overlay">
+            <span data-i18n="gallery_4">吧台與啤酒設備</span>
+            <small data-i18n="gallery_4_sub">德國釀酒師監製</small>
+          </div>
+        </div>
+        <div class="gallery-item" data-aos="fade-up" data-aos-delay="400">
+          <img src="https://pimg.1px.tw/kateblythe/1636139630-1751772746-g.jpg" alt="手工烘焙坊" class="gallery-img">
+          <div class="gallery-overlay">
+            <span data-i18n="gallery_5">手工烘焙坊</span>
+            <small data-i18n="gallery_5_sub">每日新鮮出爐</small>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials Section -->
+  <section class="testimonials section">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <div class="section-label" data-i18n="testimonials_label">REVIEWS</div>
+        <h2 class="section-title" data-i18n="testimonials_title">顧客好評</h2>
+      </div>
+      <div class="testimonials-slider" data-aos="fade-up">
+        <div class="testimonial-card active">
+          <div class="testimonial-stars">
+            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+          </div>
+          <p class="testimonial-text">"初訪寶萊納餐廳頗令人滿意，寬敞的用餐空間和超nice的服務態度，德式豬腳外酥內嫩，啤酒新鮮好喝，下次一定再來！"</p>
+          <div class="testimonial-author">- 悠Yo一家親 / 部落格評論</div>
+        </div>
+        <div class="testimonial-card">
+          <div class="testimonial-stars">
+            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+          </div>
+          <p class="testimonial-text">"Fresh beer and friendly staff. Felt we were so far from Taipei. A wonderful escape from the city — the outdoor beer garden is perfect for a relaxing afternoon."</p>
+          <div class="testimonial-author">- Michelle B / TripAdvisor</div>
+        </div>
+        <div class="testimonial-card">
+          <div class="testimonial-stars">
+            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+          </div>
+          <p class="testimonial-text">"啤酒轟炸雞的啤酒香氣很獨特，炒飯出乎意料的好吃，烏龍麵湯頭清爽宜人，附設烘焙坊裝潢也很漂亮，是上班族的午餐愛店！"</p>
+          <div class="testimonial-author">- 複製凱特 / 部落格評論</div>
+        </div>
+        <div class="testimonial-card">
+          <div class="testimonial-stars">
+            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-stroke"></i>
+          </div>
+          <p class="testimonial-text">"Great place for dinner and dessert. Their apple strudel has the subtlety expected from a vanilla and apple combination. Stick to the German dishes for the best experience!"</p>
+          <div class="testimonial-author">- Alicia Medina / TripAdvisor</div>
+        </div>
+        <div class="testimonial-card">
+          <div class="testimonial-stars">
+            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+          </div>
+          <p class="testimonial-text">"The best locally brewed beer I've had to date. The outdoor deck is spacious and the pork knuckle's crispy skin is exceptional. Well worth the visit!"</p>
+          <div class="testimonial-author">- elektronisk / Forumosa</div>
+        </div>
+        <div class="testimonial-card">
+          <div class="testimonial-stars">
+            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+          </div>
+          <p class="testimonial-text">"適合大團體聚餐的好地方，食物品質優良份量也很大方。鹹蛋黃義大利麵比一般奶油版本好吃太多了，搭配啤酒簡直完美！"</p>
+          <div class="testimonial-author">- 吳大爺 / 部落格評論</div>
+        </div>
+        <div class="testimonial-card">
+          <div class="testimonial-stars">
+            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+          </div>
+          <p class="testimonial-text">"轟炸雞外酥內嫩、啤酒香氣若隱若現，德式肉腸披薩餅皮薄脆有嚼勁、起司給的很大方。空間寬敞舒適，值得一訪！"</p>
+          <div class="testimonial-author">- 微微旅途 / 部落格評論</div>
+        </div>
+        <div class="testimonial-card">
+          <div class="testimonial-stars">
+            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-stroke"></i>
+          </div>
+          <p class="testimonial-text">"寬敞的歐式鄉村風格內裝讓人印象深刻，德國生啤麥芽香氣濃郁、口感滑順。心型蝴蝶餅鬆軟有嚼勁，烤春雞外皮酥脆肉質鮮嫩。"</p>
+          <div class="testimonial-author">- 艾方妮 / 部落格評論</div>
+        </div>
+        <div class="testimonial-card">
+          <div class="testimonial-stars">
+            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+          </div>
+          <p class="testimonial-text">"道地的巴伐利亞生活體驗！戶外用餐區可以欣賞台北全景，進口德國香腸和新鮮海鮮都很棒，非常適合慶祝聚會。"</p>
+          <div class="testimonial-author">- Bella / 部落格評論</div>
+        </div>
+        <div class="testimonial-card">
+          <div class="testimonial-stars">
+            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-stroke"></i>
+          </div>
+          <p class="testimonial-text">"氣氛感覺很好，啤酒種類多又新鮮。週末夜裡和好友來放鬆一下，聽聽音樂喝點啤酒消消暑，小籠包配啤酒的組合太絕了！"</p>
+          <div class="testimonial-author">- 妮喃小語 / Fonfood</div>
+        </div>
+        <div class="testimonial-card">
+          <div class="testimonial-stars">
+            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+          </div>
+          <p class="testimonial-text">"Lots of beer to choose from and a wide selection of staple foods — pizza, sausages, pasta. I can highly recommend the sausage pizza! A pleasant place to enjoy being somewhere not so crowded."</p>
+          <div class="testimonial-author">- Safemach / TripAdvisor</div>
+        </div>
+        <div class="testimonial-card">
+          <div class="testimonial-stars">
+            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+          </div>
+          <p class="testimonial-text">"It might not be perfect, but it's a very enjoyable Bavarian style restaurant. The Kässpatzen, Haxn, and Obazda are all great. Probably the best German restaurant in Taiwan."</p>
+          <div class="testimonial-author">- olm / Forumosa</div>
+        </div>
+        <div class="testimonial-dots">
+          <span class="dot active" data-index="0"></span>
+          <span class="dot" data-index="1"></span>
+          <span class="dot" data-index="2"></span>
+          <span class="dot" data-index="3"></span>
+          <span class="dot" data-index="4"></span>
+          <span class="dot" data-index="5"></span>
+          <span class="dot" data-index="6"></span>
+          <span class="dot" data-index="7"></span>
+          <span class="dot" data-index="8"></span>
+          <span class="dot" data-index="9"></span>
+          <span class="dot" data-index="10"></span>
+          <span class="dot" data-index="11"></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact / Map Section -->
+  <section class="contact section" id="contact">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <div class="section-label" data-i18n="contact_label">VISIT US</div>
+        <h2 class="section-title" data-i18n="contact_title">聯絡我們</h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info" data-aos="fade-right">
+          <div class="contact-card">
+            <div class="contact-item">
+              <div class="contact-icon"><i class="fas fa-location-dot"></i></div>
+              <div>
+                <h4 data-i18n="contact_address_label">餐廳地址</h4>
+                <p data-i18n="contact_address">台北市北投區大度路三段296巷41號</p>
+                <small data-i18n="contact_address_note">捷運關渡站1號出口，步行約8分鐘</small>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon"><i class="fas fa-phone"></i></div>
+              <div>
+                <h4 data-i18n="contact_phone_label">訂位電話</h4>
+                <p><a href="tel:02-2891-7677">02-2891-7677</a></p>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon"><i class="fas fa-clock"></i></div>
+              <div>
+                <h4 data-i18n="contact_hours_label">營業時間</h4>
+                <p data-i18n="contact_hours">週一至週日 11:00 - 22:30</p>
+                <small data-i18n="contact_hours_note">最後點餐時間 21:30</small>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon"><i class="fas fa-dollar-sign"></i></div>
+              <div>
+                <h4 data-i18n="contact_price_label">平均消費</h4>
+                <p data-i18n="contact_price">約 NT$500 - 1,000 / 人</p>
+                <small data-i18n="contact_price_note">需另加10%服務費</small>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-social">
+            <h4 data-i18n="contact_social_label">追蹤我們</h4>
+            <div class="social-links">
+              <a href="https://www.facebook.com/TaipeiPaulanerGuanDu/" target="_blank" rel="noopener" aria-label="Facebook">
+                <i class="fab fa-facebook-f"></i>
+              </a>
+              <a href="https://www.instagram.com/paulanertaipei/" target="_blank" rel="noopener" aria-label="Instagram">
+                <i class="fab fa-instagram"></i>
+              </a>
+              <a href="https://www.google.com/maps/place/%E5%8F%B0%E5%8C%97%E5%AF%B6%E8%90%8A%E7%B4%8D%E5%95%A4%E9%85%92%E9%A4%90%E5%BB%B3/@25.1237775,121.4662161,20.5z/" target="_blank" rel="noopener" aria-label="Google Maps">
+                <i class="fab fa-google"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-map" data-aos="fade-left">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d903.2!2d121.4662161!3d25.1237775!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3442af74e089a843%3A0x4e4508a8383252cc!2z5Y-w5YyX5a-254Gr57SN5ZWk6YWS6aSQ5buz!5e0!3m2!1szh-TW!2stw!4v1700000000000!5m2!1szh-TW!2stw"
+            width="100%"
+            height="100%"
+            style="border:0;"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            title="台北寶萊納啤酒餐廳位置">
+          </iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Banner -->
+  <section class="cta-banner">
+    <div class="container">
+      <div class="cta-content" data-aos="fade-up">
+        <h2 data-i18n="cta_title">今晚，來一杯正宗的慕尼黑啤酒吧！</h2>
+        <p data-i18n="cta_desc">預約訂位，享受美好的德式啤酒餐廳之夜</p>
+        <a href="tel:02-2891-7677" class="btn btn-primary btn-lg" data-i18n="cta_btn">
+          <i class="fas fa-phone"></i> 02-2891-7677 立即訂位
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="footer-logo">
+            <img src="https://www.paulaner.com/assets/images/header/logo_180px.png" alt="Paulaner Logo" class="footer-logo-img">
+            <span>PAULANER TAIPEI</span>
+          </div>
+          <p data-i18n="footer_desc">源自1634年慕尼黑的百年釀酒工藝，在台北為您呈現最正宗的德式啤酒與美食體驗。</p>
+          <div class="social-links">
+            <a href="https://www.facebook.com/TaipeiPaulanerGuanDu/" target="_blank" rel="noopener" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="https://www.instagram.com/paulanertaipei/" target="_blank" rel="noopener" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <h4 data-i18n="footer_nav">快速導覽</h4>
+          <ul>
+            <li><a href="#about" data-i18n="nav_about">關於我們</a></li>
+            <li><a href="#features" data-i18n="nav_features">餐廳特色</a></li>
+            <li><a href="#menu" data-i18n="nav_menu">精選菜單</a></li>
+            <li><a href="#gallery" data-i18n="nav_gallery">餐廳環境</a></li>
+            <li><a href="#contact" data-i18n="nav_contact">聯絡我們</a></li>
+          </ul>
+        </div>
+        <div class="footer-contact">
+          <h4 data-i18n="footer_info">餐廳資訊</h4>
+          <ul>
+            <li><i class="fas fa-location-dot"></i> <span data-i18n="contact_address">台北市北投區大度路三段296巷41號</span></li>
+            <li><i class="fas fa-phone"></i> <a href="tel:02-2891-7677">02-2891-7677</a></li>
+            <li><i class="fas fa-clock"></i> <span data-i18n="contact_hours">週一至週日 11:00 - 22:30</span></li>
+            <li><i class="fas fa-train-subway"></i> <span data-i18n="footer_mrt">捷運關渡站1號出口</span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 台北寶萊納啤酒餐廳 Taipei Paulaner Beer Restaurant. <span data-i18n="footer_rights">All Rights Reserved.</span></p>
+        <p class="footer-group" data-i18n="footer_group">南僑集團旗下餐廳</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">
+    <i class="fas fa-chevron-up"></i>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
